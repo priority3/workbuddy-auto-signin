@@ -54,6 +54,9 @@ jobs:
           - label: "账号 4"
             secret_name: WORKBUDDY_AUTH_JSON_4
             uid: ${{ vars.WB_ACCOUNT_UID_4 }}
+          - label: "账号 5"
+            secret_name: WORKBUDDY_AUTH_JSON_5
+            uid: ${{ vars.WB_ACCOUNT_UID_5 }}
 
     env:
       WORKBUDDY_BUDGET_SECONDS: "420"
